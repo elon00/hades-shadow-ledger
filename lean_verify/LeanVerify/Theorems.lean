@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hades_shadow_ledger_reentrancy_blocked
+#print axioms hades_shadow_ledger_underpaid_rejected
+#print axioms hades_shadow_ledger_zero_owner_rejected
+#print axioms hades_shadow_ledger_mint_preserves_cap
+#print axioms hades_shadow_ledger_mint_conserves_supply_diff
+end LeanVerify
